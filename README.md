@@ -1,7 +1,7 @@
 # Sistema de Pronto-Atendimento — Projeto Integrador (Estruturas Lineares)
 
 - **Universidade:** UMC — Disciplina: Estruturas Lineares — Prof. Leonardo Torres
-- **Integrantes (trio): Carlos Eduardo Sato Facchini
+- **Integrantes: Carlos Eduardo Sato Facchini
 - **Linguagem:** Python 3.9+ 
 - **Banco de dados:** SQLite (relacional) arquivo `hospital.db` 
 
