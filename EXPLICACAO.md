@@ -134,13 +134,3 @@ Aqui as estruturas se juntam ao banco. A classe `Hospital` tem `self.fila` (Fila
 Testes automáticos (`unittest`): FIFO, LIFO, navegação da lista, merge sort comparado com `sorted()` em 200 listas aleatórias (só no teste, para conferir) e o fluxo completo do hospital com banco em memória (`:memory:`), incluindo desfazer e restaurar a fila.
 
 ---
-
-## 9. Perguntas prováveis na defesa
-
-1. **Por que fila e não lista comum?** Para ter enfileirar/desenfileirar O(1) e a regra FIFO garantida pela própria estrutura.
-2. **Por que pilha para desfazer?** Porque a ação mais recente deve ser revertida primeiro (LIFO).
-3. **Por que lista dupla na linha do tempo?** Navegar nos dois sentidos em O(1).
-4. **Por que Merge Sort?** O(n log n) garantido, estável; custo de O(n) de memória.
-5. **Qual a complexidade de remover alguém do meio da fila?** O(n): precisa percorrer. Só acontece no desfazer.
-6. **O que acontece se fechar o programa?** Pacientes, fila e prontuários estão no SQLite; a fila é reconstruída ao abrir. O histórico de desfazer (pilha) se perde.
-7. **Por que não usar `ORDER BY`/`sorted`?** Exigência do enunciado: o objetivo é implementar a lógica do algoritmo.
