@@ -68,15 +68,6 @@ tests/               testes automáticos
 EXPLICACAO.md        explicação didática de cada arquivo
 ```
 
-## 8. Roteiro de demonstração (apresentação)
-
-1. Cadastrar 3 pacientes (opção 1) e registrar a chegada de todos (opção 2).
-2. Ver a fila (opção 3) e chamar o próximo duas vezes (opção 4): sai na ordem de chegada.
-3. Listar ordenado por nome e por idade decrescente (opção 5).
-4. Abrir a linha do tempo de um paciente e usar P/A/I/F (opção 6).
-5. Ver o histórico (opção 8) e desfazer ações (opção 7), mostrando a fila voltando ao estado anterior.
-6. Fechar e reabrir o programa: pacientes, fila e prontuários continuam lá.
-
 ## 9. Limitações conhecidas
 
 - O histórico de desfazer fica só na memória (zera ao fechar o programa).
